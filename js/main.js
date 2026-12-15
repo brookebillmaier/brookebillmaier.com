@@ -21693,7 +21693,7 @@
                 ));
                 var e = t.querySelector(".header__email button");
                 e.addEventListener("click", ( () => {
-                    navigator.clipboard.writeText("hi@brookecodes.com"),
+                    navigator.clipboard.writeText("hi@brookebillmaier.com"),
                     e.classList.add("is-copied"),
                     e.addEventListener("animationend", ( () => {
                         e.classList.remove("is-copied")
